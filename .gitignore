@@ -1,0 +1,54 @@
+﻿### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### IDE artifacts ###
+.idea/
+*.iml
+
+### Build artifacts ###
+out/
+build/
+target/
+
+### Java ###
+*.class
+*.jar
+
+### Libraries (prefer using Maven/Gradle) ###
+lib/*.jar
+
+# Logs
+*.log
+
+# User-specific files
+*.swp
+

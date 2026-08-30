@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px auto; padding: 0 10px; }
+h1{color:#2b7a78}
+section{margin-bottom:20px;padding:10px;border:1px solid #ddd;border-radius:6px}
+input{display:block;margin:6px 0;padding:6px;width:100%;max-width:400px}
+button{margin-top:6px;padding:6px 10px}
+#produtores li{margin:6px 0}
